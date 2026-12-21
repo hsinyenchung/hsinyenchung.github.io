@@ -4,296 +4,288 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HsinYen (Steven) Chung</title>
-<meta name="claude:search" content="A one-page personal website for an independent helper who sets up AI tools for small businesses in English and Chinese. It lists services, one client example, work history, and links to articles and videos. A bold blue header holds an illustrated shop counter with a phone showing chat replies in two languages. Similar to a freelancer portfolio or a consultant's home page.">
-<meta name="description" content="HsinYen (Steven) Chung helps small businesses in the San Francisco Bay Area put AI to work, in English and Chinese. Ten years building software at JPMorgan Chase and Spuree.">
-<meta property="og:title" content="HsinYen (Steven) Chung: AI help for small businesses">
-<meta property="og:description" content="Customer replies in two languages, to-do lists from voice notes, and social posts from photos you already take. San Jose, California.">
+<meta name="claude:search" content="A one-page personal website for an engineer in San Jose who builds AI agent products, makes AI short films and plays tennis. It shows what he is working on now, where he shares on dev.to, LinkedIn, X, YouTube and Instagram with his latest posts, and a short background. A mint header holds a drawing of his desk with a laptop, a film clapper and a black-and-mint tennis racket. Similar to a personal home page or an about-me page.">
+<meta name="description" content="HsinYen (Steven) Chung, engineer in San Jose. I build AI agent products, make AI short films with a human in the loop, and help small businesses use AI, in English and Chinese.">
+<meta property="og:title" content="HsinYen (Steven) Chung">
+<meta property="og:description" content="Engineer in San Jose. AI agent products, AI short films with a human in the loop, small-business AI help, and a lot of tennis.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Instrument+Sans:wght@400;600&family=Noto+Sans+TC:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0e1220);--ink:light-dark(#14161c,#eef0f6);--muted:light-dark(#555c6c,#a9afbf);
-  --soft:light-dark(#f3f5fb,#151a2b);--line:light-dark(#e3e6ee,#262c40);
-  --blue:#2346d6;--blue2:#3a5df0;--butter:#ffe9a8;--tomato:#ff5a36;--tomato-ink:light-dark(#d23a17,#ff7a5c)}
+  --bg:light-dark(#ffffff,#0d1316);--ink:light-dark(#11161c,#ecf3f2);--muted:light-dark(#545d68,#a6b2b4);
+  --soft:light-dark(#f1f7f6,#131c20);--line:light-dark(#dfe7e6,#243136);
+  --mint:light-dark(#9be7d8,#0f3a35);--mint-ink:light-dark(#0f1a1c,#e6fffa);
+  --tomato:#ff5a36;--tomato-ink:light-dark(#cf3816,#ff7d5f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Outfit,"Noto Sans TC",system-ui,sans-serif;line-height:1.1;margin:0}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
 h3{font-size:20px;margin-bottom:6px}
 p{margin:0 0 14px}
 a{color:inherit}
-img,svg{max-width:100%}
+svg{max-width:100%}
 .band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.muted{color:var(--muted)}
+a:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
 
 /* header */
-.top{background:var(--blue);color:#fff}
+.top{background:var(--mint);color:var(--mint-ink);padding-block:0}
 nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:20px}
 nav b{font-family:Outfit,sans-serif;font-size:19px}
 nav div{display:flex;flex-wrap:wrap;gap:4px 20px}
-nav a{text-decoration:none;opacity:.9;padding:10px 0}
-nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(36px,5vw,72px)}
-.hero h1{font-size:clamp(36px,5.4vw,56px);margin-bottom:18px}
-.hero .lead{font-size:clamp(19px,2.2vw,23px);line-height:1.45;margin-bottom:18px}
-.hero .where{opacity:.85;margin-bottom:26px}
+.hero h1{font-size:clamp(38px,5.6vw,58px);margin-bottom:18px}
+.hero .lead{font-size:clamp(19px,2.2vw,23px);line-height:1.45;margin-bottom:16px}
+.hero .where{opacity:.8;margin-bottom:26px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none}
 .btn.solid{background:var(--tomato);color:#fff}
-.btn.line{border:2px solid rgba(255,255,255,.7);color:#fff}
-.btn:focus-visible,nav a:focus-visible,.list a:focus-visible{outline:3px solid var(--butter);outline-offset:3px}
+.btn.line{border:2px solid currentColor}
 .art{width:100%;height:auto;display:block}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
 
-/* services */
-.do{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px}
-.do h3::before{content:"";display:block;width:14px;height:14px;border-radius:50%;background:var(--tomato);margin-bottom:14px}
-.do p{color:var(--muted);margin:0}
-@media(max-width:980px){.do{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.do{grid-template-columns:minmax(0,1fr)}}
+/* now */
+.now{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.now h3::before{content:"";display:block;width:14px;height:14px;border-radius:50%;background:var(--tomato);margin-bottom:14px}
+.now p{color:var(--muted);margin-bottom:10px}
+.now a{font-weight:600;color:var(--tomato-ink);text-decoration:none}
+.now a:hover{text-decoration:underline}
+@media(max-width:1000px){.now{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.now{grid-template-columns:minmax(0,1fr)}}
 
-/* example */
-.ex{background:var(--butter);color:#1d1a10}
-.ex .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
-.ex .kicker{font-weight:600;margin-bottom:8px}
-.figs{display:grid;gap:18px}
-.fig{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:baseline;border-top:2px solid rgba(29,26,16,.18);padding-top:14px}
-.fig b{font-family:Outfit,sans-serif;font-size:clamp(40px,6vw,60px);line-height:1;color:#c2381a}
-@media(max-width:820px){.ex .grid{grid-template-columns:minmax(0,1fr)}}
-
-/* background */
-.rows{display:grid;gap:0}
-.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:18px 0;border-top:1px solid var(--line)}
-.row:last-child{border-bottom:1px solid var(--line)}
-.row .yr{font-family:Outfit,sans-serif;font-weight:600;color:var(--tomato-ink)}
-.row p{margin:4px 0 0;color:var(--muted)}
-@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
-
-/* writing */
-.posts{background:var(--soft)}
-.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
-.cols h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
-.cols h3 a{font-family:"Instrument Sans",sans-serif;font-size:14px;font-weight:600;color:var(--tomato-ink)}
+/* where I share */
+.share{background:var(--soft)}
+.plats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px}
+.plat h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:10px}
+.plat h3 a{font-family:"Instrument Sans",sans-serif;font-size:14px;font-weight:600;color:var(--tomato-ink)}
+.plat .what{color:var(--muted);font-size:16px;margin-bottom:4px}
 .list{list-style:none;margin:0;padding:0}
 .list li{padding:12px 0;border-bottom:1px solid var(--line)}
 .list a{text-decoration:none;font-weight:600;line-height:1.35;display:block}
 .list a:hover{text-decoration:underline}
-.list time{display:block;font-size:14px;color:var(--muted);margin-top:4px}
-@media(max-width:1100px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}}
+.list small{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+@media(max-width:1180px){.plats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.plats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.plats{grid-template-columns:minmax(0,1fr)}}
 
-/* chinese + contact */
-.zh .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;align-items:start}
-.zh p{font-size:18px;max-width:40em}
-@media(max-width:820px){.zh .grid{grid-template-columns:minmax(0,1fr)}}
-.end{background:var(--blue);color:#fff}
+/* about */
+.about .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 56px;align-items:start}
+.about p{max-width:40em}
+.facts{display:grid;gap:0;margin-top:8px}
+.facts div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 20px;padding:12px 0;border-top:1px solid var(--line)}
+.facts span{font-family:Outfit,sans-serif;font-weight:600;color:var(--tomato-ink)}
+.facts p{margin:0}
+.zh{font-size:18px}
+@media(max-width:820px){.about .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.facts div{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.end{background:var(--mint);color:var(--mint-ink)}
 .end .grid{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:center}
-.end p{max-width:36em;opacity:.92}
-footer{padding-top:28px;margin-top:36px;border-top:1px solid rgba(255,255,255,.25);font-size:14px;opacity:.8}
+.end p{max-width:34em}
+footer{padding-top:24px;margin-top:36px;border-top:1px solid currentColor;font-size:14px;opacity:.75}
 @media(prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-1px)}}
 </style>
 </head>
 <body>
 
-<header class="top band" style="padding-block:0">
+<header class="top band">
   <div class="wrap">
     <nav aria-label="Main">
       <b>HsinYen (Steven) Chung</b>
       <div>
-        <a href="#what">What I do</a>
-        <a href="#example">Example</a>
-        <a href="#writing">Writing and videos</a>
+        <a href="#now">Now</a>
+        <a href="#share">Where I share</a>
+        <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
     <div class="hero">
       <div>
-        <h1>AI help for small businesses, in English and 中文</h1>
-        <p class="lead">I sit down with owners and set up ChatGPT for the work that eats their day: answering customers, keeping track of tasks and posting on social media. Then I make sure you can run it yourself.</p>
-        <p class="where">San Jose, California · in person across the Bay Area</p>
+        <h1>HsinYen (Steven) Chung</h1>
+        <p class="lead">Engineer in San Jose. I build AI agent products, make AI short films with a human in the loop, and play a lot of tennis.</p>
+        <p class="where">San Jose, California · English and 中文</p>
         <div class="btns">
-          <a class="btn solid" href="#contact">Get in touch</a>
+          <a class="btn solid" href="#now">What I'm working on</a>
           <a class="btn line" href="https://www.linkedin.com/in/hsinyenchung/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
-      <svg class="art" viewBox="0 0 560 440" role="img" aria-label="Illustration of a bakery counter: a cake on a stand, a phone showing customer messages answered in English and Chinese, and a to-do list">
+      <svg class="art" viewBox="0 0 560 440" role="img" aria-label="Drawing of a desk by a window: a laptop with an agent session open, a film clapper for scene 4, take 2, and a black-and-mint tennis racket with a ball on the floor">
         <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c6ff"/><stop offset="1" stop-color="#e6eeff"/></linearGradient>
-          <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef2fb"/></linearGradient>
-          <clipPath id="win"><rect x="52" y="70" width="236" height="168" rx="6"/></clipPath>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a8"/><stop offset="1" stop-color="#fff2de"/></linearGradient>
+          <clipPath id="win"><rect x="48" y="48" width="224" height="150" rx="6"/></clipPath>
+          <clipPath id="face"><ellipse cx="0" cy="-70" rx="58" ry="80"/></clipPath>
+          <clipPath id="low"><rect x="-90" y="-62" width="180" height="120"/></clipPath>
         </defs>
-        <!-- wall -->
-        <rect x="0" y="0" width="560" height="440" rx="28" fill="#3a5df0"/>
+        <rect width="560" height="440" rx="28" fill="#7fd6c5"/>
         <!-- window -->
-        <rect x="44" y="62" width="252" height="184" rx="10" fill="#ffffff"/>
+        <rect x="40" y="40" width="240" height="166" rx="10" fill="#ffffff"/>
         <g clip-path="url(#win)">
-          <rect x="52" y="70" width="236" height="168" fill="url(#sky)"/>
-          <circle cx="232" cy="112" r="22" fill="#fff4c9"/>
-          <path d="M52 238 L52 176 Q100 150 150 172 T288 160 L288 238Z" fill="#c9d8fb"/>
-          <rect x="70" y="170" width="44" height="68" fill="#b2c5f5"/><rect x="124" y="150" width="36" height="88" fill="#a6bcf2"/><rect x="214" y="178" width="52" height="60" fill="#b2c5f5"/>
+          <rect x="48" y="48" width="224" height="150" fill="url(#sky)"/>
+          <circle cx="206" cy="150" r="30" fill="#ff8a5c"/>
+          <path d="M48 198 L48 150 Q96 120 150 146 T272 138 L272 198Z" fill="#e7b98f"/>
+          <path d="M48 198 L48 172 Q110 150 170 170 T272 166 L272 198Z" fill="#c98f68"/>
         </g>
-        <rect x="167" y="70" width="6" height="168" fill="#ffffff"/>
-        <!-- awning -->
-        <g>
-          <rect x="30" y="38" width="280" height="30" fill="#ff5a36"/>
-          <path d="M30 68 q17.5 22 35 0 q17.5 22 35 0 q17.5 22 35 0 q17.5 22 35 0 q17.5 22 35 0 q17.5 22 35 0 q17.5 22 35 0 q17.5 22 35 0 Z" fill="#ff5a36"/>
-          <path d="M65 38 h35 v30 q-17.5 22 -35 0Z M135 38 h35 v30 q-17.5 22 -35 0Z M205 38 h35 v30 q-17.5 22 -35 0Z M275 38 h35 v30 q-17.5 22 -35 0Z" fill="#ffffff"/>
-          <rect x="30" y="38" width="280" height="6" fill="#000" opacity=".08"/>
+        <rect x="157" y="48" width="6" height="150" fill="#ffffff"/>
+        <!-- desk -->
+        <rect x="0" y="300" width="560" height="16" fill="#3a4554"/>
+        <rect x="0" y="300" width="560" height="4" fill="#56647a"/>
+        <rect x="0" y="316" width="560" height="92" fill="#232b36"/>
+        <rect x="0" y="316" width="560" height="10" fill="#000" opacity=".2"/>
+        <rect x="0" y="408" width="560" height="32" fill="#69c3b2"/>
+        <!-- clapper -->
+        <ellipse cx="140" cy="301" rx="66" ry="5" fill="#000" opacity=".2"/>
+        <rect x="80" y="238" width="122" height="62" rx="4" fill="#14181e"/>
+        <g font-family="Outfit,sans-serif" font-weight="700" fill="#ffffff">
+          <text x="92" y="262" font-size="13">SCENE 4</text>
+          <text x="92" y="286" font-size="13">TAKE 2</text>
         </g>
-        <!-- shelf sign -->
-        <rect x="330" y="58" width="190" height="44" rx="8" fill="#ffe9a8"/>
-        <text x="425" y="86" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="18" fill="#1d1a10">Open 10 to 6</text>
-        <!-- counter -->
-        <rect x="0" y="316" width="560" height="124" fill="#ff5a36"/>
-        <rect x="0" y="302" width="560" height="18" fill="#ffd6c8"/>
-        <rect x="0" y="320" width="560" height="10" fill="#000" opacity=".12"/>
-        <rect x="0" y="380" width="560" height="60" fill="#e94a27"/>
-        <!-- cake stand -->
-        <ellipse cx="128" cy="304" rx="70" ry="8" fill="#000" opacity=".14"/>
-        <rect x="120" y="262" width="16" height="40" fill="#ffffff"/>
-        <rect x="128" y="262" width="8" height="40" fill="#dfe5f2"/>
-        <ellipse cx="128" cy="300" rx="38" ry="6" fill="#ffffff"/>
-        <ellipse cx="128" cy="262" rx="72" ry="9" fill="#ffffff"/>
-        <rect x="74" y="196" width="108" height="64" rx="10" fill="#ffe9a8"/>
-        <rect x="140" y="196" width="42" height="64" rx="10" fill="#f6d985"/>
-        <rect x="74" y="222" width="108" height="9" fill="#ffffff"/>
-        <path d="M70 200 q10 -26 58 -26 q48 0 58 26 q-6 10 -12 0 q-6 12 -14 0 q-7 12 -15 0 q-8 12 -16 0 q-8 12 -16 0 q-8 12 -15 0 q-7 12 -14 0 q-6 10 -14 0Z" fill="#ffffff"/>
-        <circle cx="104" cy="172" r="7" fill="#ff5a36"/><circle cx="128" cy="166" r="8" fill="#ff5a36"/><circle cx="152" cy="172" r="7" fill="#ff5a36"/>
-        <circle cx="126" cy="163" r="2.5" fill="#fff" opacity=".7"/>
-        <!-- phone -->
-        <ellipse cx="380" cy="306" rx="86" ry="9" fill="#000" opacity=".16"/>
-        <rect x="300" y="112" width="160" height="196" rx="24" fill="#14161c"/>
-        <rect x="310" y="124" width="140" height="172" rx="16" fill="url(#glass)"/>
-        <rect x="358" y="128" width="44" height="7" rx="3.5" fill="#14161c"/>
-        <g font-family="Instrument Sans,'Noto Sans TC',sans-serif" font-size="11.5">
-          <rect x="318" y="144" width="104" height="26" rx="10" fill="#e3e8f4"/>
-          <text x="326" y="161" fill="#14161c">Open on Sunday?</text>
-          <rect x="350" y="176" width="92" height="26" rx="10" fill="#2346d6"/>
-          <text x="358" y="193" fill="#ffffff">Yes, 10 to 4!</text>
-          <rect x="318" y="210" width="124" height="26" rx="10" fill="#e3e8f4"/>
-          <text x="326" y="227" fill="#14161c">週六可以取蛋糕嗎？</text>
-          <rect x="318" y="242" width="124" height="26" rx="10" fill="#2346d6"/>
-          <text x="327" y="259" fill="#ffffff">可以，下午兩點後喔</text>
+        <rect x="150" y="250" width="40" height="40" rx="3" fill="none" stroke="#ffffff" stroke-width="2" opacity=".5"/>
+        <g transform="rotate(-14 80 236)">
+          <rect x="80" y="218" width="122" height="18" rx="3" fill="#14181e"/>
+          <path d="M92 218 h14 l-10 18 h-14Z M124 218 h14 l-10 18 h-14Z M156 218 h14 l-10 18 h-14Z M188 218 h12 l-8 18 h-14Z" fill="#ffffff"/>
         </g>
-        <rect x="318" y="276" width="124" height="12" rx="6" fill="#dfe5f2"/>
-        <!-- to-do card -->
-        <g transform="rotate(6 505 250)">
-          <rect x="462" y="178" width="96" height="128" rx="8" fill="#000" opacity=".14" transform="translate(5 6)"/>
-          <rect x="462" y="178" width="96" height="128" rx="8" fill="#ffffff"/>
-          <rect x="462" y="178" width="96" height="22" rx="8" fill="#ffe9a8"/>
-          <text x="472" y="194" font-family="Outfit,sans-serif" font-weight="700" font-size="12" fill="#1d1a10">Tomorrow</text>
-          <g font-family="Instrument Sans,sans-serif" font-size="10" fill="#14161c">
-            <rect x="472" y="212" width="10" height="10" rx="2" fill="#ff5a36"/><text x="488" y="221">Order flour</text>
-            <rect x="472" y="234" width="10" height="10" rx="2" fill="none" stroke="#14161c"/><text x="488" y="243">Post special</text>
-            <rect x="472" y="256" width="10" height="10" rx="2" fill="none" stroke="#14161c"/><text x="488" y="265">Call supplier</text>
-            <rect x="472" y="278" width="10" height="10" rx="2" fill="none" stroke="#14161c"/><text x="488" y="287">Reply reviews</text>
+        <!-- laptop -->
+        <ellipse cx="350" cy="302" rx="140" ry="6" fill="#000" opacity=".22"/>
+        <rect x="246" y="148" width="208" height="140" rx="12" fill="#14181e"/>
+        <rect x="255" y="157" width="190" height="122" rx="6" fill="#1d2632"/>
+        <g font-family="ui-monospace,Menlo,monospace" font-size="11">
+          <text x="266" y="178" fill="#9be7d8">Which picture on top?</text>
+          <text x="266" y="196" fill="#c9d4df">a) desk (Recommended)</text>
+          <text x="266" y="212" fill="#c9d4df">b) bakery counter</text>
+          <text x="266" y="228" fill="#c9d4df">c) real photo</text>
+          <rect x="264" y="242" width="84" height="22" rx="6" fill="#ff5a36"/>
+          <text x="274" y="257" fill="#ffffff">1a 2a 3a</text>
+          <rect x="354" y="249" width="8" height="12" fill="#9be7d8"/>
+        </g>
+        <path d="M226 288 H474 L492 302 H208Z" fill="#c8d1db"/>
+        <rect x="320" y="288" width="60" height="5" rx="2.5" fill="#a9b4c0"/>
+        <!-- racket -->
+        <g transform="translate(506 250) rotate(-12)">
+          <ellipse cx="0" cy="-70" rx="58" ry="80" fill="#ffffff" opacity=".18"/>
+          <g clip-path="url(#face)" stroke="#f4f7f6" stroke-width="1.6" opacity=".9">
+            <path d="M-45 -160 V20 M-30 -160 V20 M-15 -160 V20 M0 -160 V20 M15 -160 V20 M30 -160 V20 M45 -160 V20"/>
+            <path d="M-70 -130 H70 M-70 -110 H70 M-70 -90 H70 M-70 -70 H70 M-70 -50 H70 M-70 -30 H70 M-70 -10 H70"/>
           </g>
+          <ellipse cx="0" cy="-70" rx="58" ry="80" fill="none" stroke="#14181e" stroke-width="13"/>
+          <ellipse cx="0" cy="-70" rx="58" ry="80" fill="none" stroke="#3fd3bd" stroke-width="13" clip-path="url(#low)"/>
+          <path d="M-24 6 L-7 54 M24 6 L7 54" stroke="#3fd3bd" stroke-width="10" stroke-linecap="round"/>
+          <rect x="-9" y="50" width="18" height="118" rx="5" fill="#3fd3bd"/>
+          <path d="M-9 70 l18 -8 M-9 88 l18 -8 M-9 106 l18 -8 M-9 124 l18 -8 M-9 142 l18 -8" stroke="#27a996" stroke-width="3"/>
+          <rect x="-11" y="164" width="22" height="12" rx="4" fill="#14181e"/>
         </g>
+        <!-- ball -->
+        <ellipse cx="420" cy="430" rx="16" ry="4" fill="#000" opacity=".18"/>
+        <circle cx="420" cy="414" r="15" fill="#dcef4a"/>
+        <path d="M407 406 q13 8 0 17 M433 405 q-13 9 0 18" fill="none" stroke="#ffffff" stroke-width="2.5"/>
       </svg>
     </div>
   </div>
 </header>
 
 <main>
-<section id="what" class="band">
+<section id="now" class="band">
   <div class="wrap">
-    <h2>What we set up together</h2>
-    <div class="do">
-      <div><h3>Answer customers in two languages</h3><p>ChatGPT drafts replies to the questions your customers ask most, in English and Chinese. You check and send instead of typing from scratch.</p></div>
-      <div><h3>Turn voice notes into a to-do list</h3><p>Talk through your day into your phone at closing time. You get a short, clear list for tomorrow.</p></div>
-      <div><h3>Post without a production day</h3><p>A week of social posts drafted from photos you already take, and short videos in your own voice without filming.</p></div>
-      <div><h3>Keep it running on your own</h3><p>Each session ends with a one-page guide and copy-paste prompts, so you and your staff can do it the next morning without me.</p></div>
+    <h2>What I'm working on now</h2>
+    <div class="now">
+      <div>
+        <h3>Memory for AI agents</h3>
+        <p>I lead engineering at Spuree, where we build Folio Continuity: project memory that people and their AI agents, such as Claude, Codex and ChatGPT, share, so the next person or agent starts from the record.</p>
+        <a href="https://dev.to/hsin_yenchung_5562e7d5c9/ai-agents-can-do-the-work-but-who-remembers-why-3n7g" target="_blank" rel="noopener">Why I'm building it</a>
+      </div>
+      <div>
+        <h3>AI short dramas</h3>
+        <p>I help build Oomo TV and make short dramas with AI, with a human in the loop. Forget Me Slowly is a San Francisco remake of a Chinese AI short, made with its creator's permission.</p>
+        <a href="https://www.youtube.com/shorts/lw7Cig2Wnhw" target="_blank" rel="noopener">Watch part 1</a>
+      </div>
+      <div>
+        <h3>AI help for small businesses</h3>
+        <p>Helping owners in the Bay Area set up ChatGPT for customer replies, to-do lists and social posts, in English and 中文, so they can run it themselves.</p>
+        <a href="#contact">Get in touch</a>
+      </div>
+      <div>
+        <h3>AI Steven</h3>
+        <p>AI me, living Bay Area life, mostly tennis. Short funny videos made with AI, with a human in the loop.</p>
+        <a href="https://www.instagram.com/stevenchung_hsinyen/" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="example" class="band ex">
+<section id="share" class="band share">
+  <div class="wrap">
+    <h2>Where I share</h2>
+    <div class="plats">
+      <div class="plat">
+        <h3>dev.to <a href="https://dev.to/hsin_yenchung_5562e7d5c9" target="_blank" rel="noopener">All 7 posts</a></h3>
+        <p class="what">Long write-ups on AI agents, memory and Claude Code.</p>
+        <ul class="list">
+          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/i-had-224-tools-connected-to-claude-code-only-3-were-loaded-in-full-at-the-start-42e9" target="_blank" rel="noopener">I had 224 tools connected to Claude Code. Only 3 were loaded in full at the start.</a><small>Nov 26, 2026</small></li>
+          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/most-of-the-2026-ai-agent-stack-maps-onto-classic-architecture-styles-2379" target="_blank" rel="noopener">Most of the 2026 AI agent stack maps onto classic architecture styles</a><small>Nov 25, 2026</small></li>
+          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/13-papers-on-ai-agent-memory-the-biggest-lesson-is-to-keep-the-originals-1hi7" target="_blank" rel="noopener">13 papers on AI agent memory: the biggest lesson is to keep the originals</a><small>Nov 9, 2026</small></li>
+        </ul>
+      </div>
+      <div class="plat">
+        <h3>LinkedIn <a href="https://www.linkedin.com/in/hsinyenchung/recent-activity/all/" target="_blank" rel="noopener">All posts</a></h3>
+        <p class="what">Work updates, launches and what I learn at events.</p>
+        <ul class="list">
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526510656775180288/" target="_blank" rel="noopener">Went to Stripe's Build Day and met a bunch of builders and founders…</a><small>Nov 12, 2026</small></li>
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511571006218522624/" target="_blank" rel="noopener">Your agents are working and you shouldn't have to chase their context…</a><small>Oct 1, 2026</small></li>
+          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7498459681074372608/" target="_blank" rel="noopener">Many people can imagine an animated scene, but very few know how to create one…</a><small>Aug 26, 2026</small></li>
+        </ul>
+      </div>
+      <div class="plat">
+        <h3>X <a href="https://x.com/hsinyen_chung" target="_blank" rel="noopener">@hsinyen_chung</a></h3>
+        <p class="what">Short notes on agent memory, as I work it out.</p>
+        <ul class="list">
+          <li><a href="https://x.com/hsinyen_chung/status/2120547096897991012" target="_blank" rel="noopener">The hardest problem might not be memory extraction. It's permissions…</a><small>Nov 11, 2026</small></li>
+          <li><a href="https://x.com/hsinyen_chung/status/2119632951176810753" target="_blank" rel="noopener">A memory layer for AI agents: sources, distillation, project memory, agent actions…</a><small>Nov 8, 2026</small></li>
+        </ul>
+      </div>
+      <div class="plat">
+        <h3>YouTube <a href="https://www.youtube.com/@hsinyenc" target="_blank" rel="noopener">@hsinyenc</a></h3>
+        <p class="what">Walkthroughs and demos of what I build.</p>
+        <ul class="list">
+          <li><a href="https://www.youtube.com/watch?v=Z6EPk6RYsB8" target="_blank" rel="noopener">Make your first post with your AI agent: a 3-minute walkthrough</a><small>Oct 21, 2026</small></li>
+          <li><a href="https://www.youtube.com/watch?v=WKpokt9SQUo" target="_blank" rel="noopener">Two people, two devices, one AI agent workspace, nothing re-explained</a><small>Aug 5, 2026</small></li>
+          <li><a href="https://www.youtube.com/watch?v=7_8cApBGWss" target="_blank" rel="noopener">OpenClaw changed how our team ships code: here's the setup</a><small>Apr 11, 2026 · most watched</small></li>
+        </ul>
+      </div>
+      <div class="plat">
+        <h3>Instagram <a href="https://www.instagram.com/stevenchung_hsinyen/" target="_blank" rel="noopener">@stevenchung_hsinyen</a></h3>
+        <p class="what">AI Steven: Bay Area life, mostly tennis.</p>
+        <ul class="list">
+          <li><a href="https://www.instagram.com/p/DhCTx1Zhctz/" target="_blank" rel="noopener">My highlight vs the other 119 points</a><small>Dec 16, 2026</small></li>
+          <li><a href="https://www.instagram.com/p/DhAKD3hyPSX/" target="_blank" rel="noopener">Please don't watch the AI drama during the changeover</a><small>Dec 16, 2026</small></li>
+          <li><a href="https://www.instagram.com/p/DdsyKo3kw9R/" target="_blank" rel="noopener">Getting a tennis court lately is harder than booking a flight</a><small>Sep 25, 2026 · most watched</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="band about">
   <div class="wrap grid">
     <div>
-      <p class="kicker">Example: a youth basketball academy in Los Angeles</p>
-      <h2>Mandarin videos in the coach's own voice, with no filming days</h2>
-      <p>The coach has run his academy for 13 years and wanted short videos that tell his story to parents, in Mandarin. He had no time to film, record or edit. Working with my team at my company, we turned his story into short scripts, cloned his voice with his consent, and made the videos with AI tools. He spent his time reviewing scripts and finished videos instead of producing them, and approved them for posting.</p>
-      <p>To make the work repeatable, I wrote a one-page guide with copy-paste ChatGPT prompts. With it, a video producer who doesn't code has since made client videos for a real-estate agent and a drink shop.</p>
+      <h2>About</h2>
+      <p class="zh" lang="zh-Hant">中文也可以，歡迎用中文跟我聯絡。</p>
     </div>
-    <div class="figs">
-      <div class="fig"><b>9</b><span>short vertical videos in Traditional and Simplified Chinese</span></div>
-      <div class="fig"><b>7</b><span>English versions made from the same scripts</span></div>
-      <div class="fig"><b>1</b><span>page of ChatGPT prompts that lets a producer who doesn't code make more</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="background" class="band">
-  <div class="wrap">
-    <h2>Ten years of building software, and five running a small business</h2>
-    <div class="rows">
-      <div class="row"><span class="yr">2025 – now</span><div><h3>Head of Engineering, Spuree · Founding Engineer, Continuity (CONT'D)</h3><p>I lead engineering for Folio Continuity, a shared workspace where people and AI agents such as Claude, Codex and ChatGPT work from the same project files.</p></div></div>
-      <div class="row"><span class="yr">2018 – 2025</span><div><h3>JPMorgan Chase (WePay), Software Engineer to Senior Lead Software Engineer</h3><p>Four promotions in six and a half years. Tech lead of a frontend team at WePay, JPMorgan Chase's payments business, for almost four years.</p></div></div>
-      <div class="row"><span class="yr">2020 – 2025</span><div><h3>Co-owner of a cake business, Sunnyvale</h3><p>Five years as a co-owner, and I built the shop's online ordering site with Stripe checkout. I know which daily tasks take an owner's time.</p></div></div>
-      <div class="row"><span class="yr">2016 – 2018</span><div><h3>NIO and Western Union</h3><p>Frontend engineer at NIO; software engineer on Western Union's digital self-service team.</p></div></div>
-      <div class="row"><span class="yr">2013 – 2016</span><div><h3>San José State University</h3><p>B.S. in Computer Science.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="writing" class="band posts">
-  <div class="wrap">
-    <h2>Writing and videos</h2>
-    <div class="cols">
-      <div>
-        <h3>dev.to <a href="https://dev.to/hsin_yenchung_5562e7d5c9" target="_blank" rel="noopener">All posts</a></h3>
-        <ul class="list">
-          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/i-had-224-tools-connected-to-claude-code-only-3-were-loaded-in-full-at-the-start-42e9" target="_blank" rel="noopener">I had 224 tools connected to Claude Code. Only 3 were loaded in full at the start.</a><time datetime="2026-11-26">Nov 26, 2026</time></li>
-          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/most-of-the-2026-ai-agent-stack-maps-onto-classic-architecture-styles-2379" target="_blank" rel="noopener">Most of the 2026 AI agent stack maps onto classic architecture styles</a><time datetime="2026-11-25">Nov 25, 2026</time></li>
-          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/13-papers-on-ai-agent-memory-the-biggest-lesson-is-to-keep-the-originals-1hi7" target="_blank" rel="noopener">13 papers on AI agent memory: the biggest lesson is to keep the originals</a><time datetime="2026-11-09">Nov 9, 2026</time></li>
-          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/ai-agents-can-do-the-work-but-who-remembers-why-3n7g" target="_blank" rel="noopener">AI Agents Can Do the Work. But Who Remembers Why?</a><time datetime="2026-11-05">Nov 5, 2026</time></li>
-          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/what-happens-after-the-agent-finishes-introducing-agent-contd-2en5" target="_blank" rel="noopener">What Happens After the Agent Finishes? Introducing Agent CONT'D</a><time datetime="2026-08-01">Aug 1, 2026</time></li>
-          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/one-markdown-file-15-landing-pages-separate-your-copy-from-your-design-1k6i" target="_blank" rel="noopener">One Markdown File, 15 Landing Pages: Separate Your Copy From Your Design</a><time datetime="2026-07-14">Jul 14, 2026</time></li>
-          <li><a href="https://dev.to/hsin_yenchung_5562e7d5c9/how-our-designer-ships-front-end-changes-without-writing-code-5936" target="_blank" rel="noopener">How Our Designer Ships Front-End Changes Without Writing Code</a><time datetime="2026-04-11">Apr 11, 2026</time></li>
-        </ul>
-      </div>
-      <div>
-        <h3>LinkedIn <a href="https://www.linkedin.com/in/hsinyenchung/recent-activity/all/" target="_blank" rel="noopener">All posts</a></h3>
-        <ul class="list">
-          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526510656775180288/" target="_blank" rel="noopener">Went to Stripe's Build Day and met a bunch of builders and founders…</a><time datetime="2026-11-12">Nov 12, 2026</time></li>
-          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7511571006218522624/" target="_blank" rel="noopener">Your agents are working and you shouldn't have to chase their context…</a><time datetime="2026-10-01">Oct 1, 2026</time></li>
-          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7498459681074372608/" target="_blank" rel="noopener">Many people can imagine an animated scene, but very few know how to create one…</a><time datetime="2026-08-26">Aug 26, 2026</time></li>
-          <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7448990026203406337/" target="_blank" rel="noopener">A designer described a front-end change in Slack. An agent turned it into a ticket, a pull request and a live preview…</a><time datetime="2026-04-12">Apr 12, 2026</time></li>
-        </ul>
-      </div>
-      <div>
-        <h3>X <a href="https://x.com/hsinyen_chung" target="_blank" rel="noopener">All posts</a></h3>
-        <ul class="list">
-          <li><a href="https://x.com/hsinyen_chung/status/2120547096897991012" target="_blank" rel="noopener">The hardest problem might not be memory extraction. It's permissions…</a><time datetime="2026-11-11">Nov 11, 2026</time></li>
-          <li><a href="https://x.com/hsinyen_chung/status/2119632951176810753" target="_blank" rel="noopener">A memory layer for AI agents: sources, distillation, project memory, agent actions…</a><time datetime="2026-11-08">Nov 8, 2026</time></li>
-          <li><a href="https://x.com/hsinyen_chung/status/2118151863824777681" target="_blank" rel="noopener">AI agents are getting really good at executing tasks. But there's a problem…</a><time datetime="2026-11-04">Nov 4, 2026</time></li>
-        </ul>
-      </div>
-      <div>
-        <h3>YouTube <a href="https://www.youtube.com/@hsinyenc" target="_blank" rel="noopener">Channel</a></h3>
-        <ul class="list">
-          <li><a href="https://www.youtube.com/watch?v=Z6EPk6RYsB8" target="_blank" rel="noopener">Make your first post with your AI agent: a 3-minute walkthrough</a><time datetime="2026-10-21">Oct 21, 2026</time></li>
-          <li><a href="https://www.youtube.com/watch?v=WKpokt9SQUo" target="_blank" rel="noopener">Two people, two devices, one AI agent workspace, nothing re-explained</a><time datetime="2026-08-05">Aug 5, 2026</time></li>
-          <li><a href="https://www.youtube.com/watch?v=Ga5Z6geruPI" target="_blank" rel="noopener">We couldn't pick a homepage design, so an AI agent built all 15</a><time datetime="2026-07-14">Jul 14, 2026</time></li>
-          <li><a href="https://www.youtube.com/watch?v=7_8cApBGWss" target="_blank" rel="noopener">OpenClaw changed how our team ships code: here's the setup</a><time datetime="2026-04-11">Apr 11, 2026</time></li>
-          <li><a href="https://www.youtube.com/watch?v=sW9qQEDUyJY" target="_blank" rel="noopener">BrandVoice Drafter drafts your message like yours</a><time datetime="2024-04-12">Apr 12, 2024</time></li>
-          <li><a href="https://www.youtube.com/watch?v=HbFf7neQtR8" target="_blank" rel="noopener">Putting a freight rate confirmation into a Google Sheet with AI</a><time datetime="2024-03-25">Mar 25, 2024</time></li>
-          <li><a href="https://www.youtube.com/watch?v=JMFGk9nyNII" target="_blank" rel="noopener">The Calendar Whisperer: taming your schedule with AI</a><time datetime="2024-01-30">Jan 30, 2024</time></li>
-        </ul>
+    <div>
+      <p>I have built software for ten years, from payments at JPMorgan Chase to AI agent products at Spuree. Outside work I co-owned a cake business in Sunnyvale for five years and built its online ordering site, so I know which daily tasks take a small-business owner's time.</p>
+      <div class="facts">
+        <div><span>2025 – now</span><p>Head of Engineering, Spuree · Founding Engineer, Continuity (CONT'D)</p></div>
+        <div><span>2018 – 2025</span><p>JPMorgan Chase (WePay), Software Engineer to Senior Lead Software Engineer; frontend tech lead for almost four years</p></div>
+        <div><span>2020 – 2025</span><p>Co-owner of a cake business, Sunnyvale</p></div>
+        <div><span>2016 – 2018</span><p>NIO, frontend engineer · Western Union, software engineer</p></div>
+        <div><span>2013 – 2016</span><p>San José State University, B.S. in Computer Science</p></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="band zh" lang="zh-Hant">
-  <div class="wrap grid">
-    <h2>中文也可以</h2>
-    <p>我可以用中文和你一起討論，把 ChatGPT 用在每天的工作上：回覆客人訊息、整理待辦事項、準備社群貼文。每次結束時，你都會拿到一頁說明和可以直接複製的提示詞，隔天自己就能用。</p>
   </div>
 </section>
 </main>
@@ -302,12 +294,12 @@ footer{padding-top:28px;margin-top:36px;border-top:1px solid rgba(255,255,255,.2
   <div class="wrap">
     <div class="grid">
       <div>
-        <h2>Get in touch</h2>
-        <p>Send me a message on LinkedIn. Tell me what kind of business you run and which task takes the most of your time.</p>
+        <h2>Say hello</h2>
+        <p>The fastest way to reach me is a message on LinkedIn, in English or 中文.</p>
       </div>
       <div class="btns">
         <a class="btn solid" href="https://www.linkedin.com/in/hsinyenchung/" target="_blank" rel="noopener">Message me on LinkedIn</a>
-        <a class="btn line" href="https://www.youtube.com/@hsinyenc" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn line" href="https://www.instagram.com/stevenchung_hsinyen/" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
     <footer>© 2026 HsinYen (Steven) Chung · San Jose, California</footer>
