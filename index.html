@@ -45,6 +45,8 @@ nav a{text-decoration:none;padding:10px 0}
 nav a:hover{text-decoration:underline}
 .shot{position:relative;margin-top:20px;background:#f3d9b0;color:#11161c;overflow:hidden}
 .shot img,.shot video{display:block;width:100%;height:min(86vh,820px);min-height:560px;object-fit:cover;object-position:70% 12%}
+.shot video{position:absolute;top:0;left:0;opacity:0;transition:opacity .7s}
+.shot video.on{opacity:1}
 .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,248,236,.92) 0,rgba(255,248,236,.72) 30%,rgba(255,248,236,0) 58%);pointer-events:none}
 .hero{position:absolute;inset:0;z-index:1;display:flex;align-items:center;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .hero>div{max-width:min(520px,44vw)}
@@ -136,6 +138,8 @@ footer{padding-top:24px;margin-top:36px;border-top:1px solid currentColor;font-s
   </div></div>
   <div class="shot">
     <img src="assets/hero-lead.jpg" width="1536" height="1024" fetchpriority="high" alt="AI picture made from my photo: me at a whiteboard of sticky notes during a team meeting, holding my tennis racket">
+    <video src="assets/hero-lead.mp4" width="1536" height="1024" muted playsinline preload="none" aria-hidden="true"></video>
+    <script>(function(){var v=document.currentScript.previousElementSibling,c=navigator.connection;if(matchMedia('(prefers-reduced-motion: reduce)').matches||(c&&c.saveData))return;v.preload='auto';v.addEventListener('playing',function(){v.classList.add('on')});v.addEventListener('ended',function(){v.classList.remove('on')});var p=v.play();if(p&&p.catch)p.catch(function(){});})();</script>
     <div class="hero">
       <div>
         <p class="kicker">Engineering leader · Founding engineer · Entrepreneur</p>
