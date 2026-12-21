@@ -45,6 +45,8 @@ nav a{text-decoration:none;padding:10px 0}
 nav a:hover{text-decoration:underline}
 .shot{position:relative;margin-top:20px;background:#f3d9b0;color:#11161c;overflow:hidden}
 .shot img,.shot video{display:block;width:100%;height:min(86vh,820px);min-height:560px;object-fit:cover;object-position:70% 40%}
+.shot video{position:absolute;top:0;left:0;opacity:0;transition:opacity .7s}
+.shot video.on{opacity:1}
 .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,248,236,.92) 0,rgba(255,248,236,.72) 30%,rgba(255,248,236,0) 58%);pointer-events:none}
 .hero{position:absolute;inset:0;z-index:1;display:flex;align-items:center;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .hero>div{max-width:min(520px,44vw)}
@@ -136,6 +138,8 @@ footer{padding-top:24px;margin-top:36px;border-top:1px solid currentColor;font-s
   </div></div>
   <div class="shot">
     <img src="assets/hero-lead.jpg" width="1536" height="1024" fetchpriority="high" alt="AI picture made from my photo: me leading a team meeting at a whiteboard of sticky notes, laughing, using my tennis racket as a pointer">
+    <video src="assets/hero-lead.mp4" width="1536" height="1024" muted playsinline preload="none" aria-hidden="true"></video>
+    <script>(function(){var v=document.currentScript.previousElementSibling,c=navigator.connection;if(matchMedia('(prefers-reduced-motion: reduce)').matches||(c&&c.saveData))return;v.preload='auto';v.addEventListener('playing',function(){v.classList.add('on')});v.addEventListener('ended',function(){v.classList.remove('on')});var p=v.play();if(p&&p.catch)p.catch(function(){});})();</script>
     <div class="hero">
       <div>
         <p class="kicker">Engineering leader · Founding engineer · Entrepreneur</p>
@@ -156,7 +160,7 @@ footer{padding-top:24px;margin-top:36px;border-top:1px solid currentColor;font-s
 <section class="band record" aria-label="Track record">
   <div class="wrap nums">
     <div><b>10 years</b><p>building software, from payments at JPMorgan Chase to AI agent products</p></div>
-    <div><b>About 15</b><p>engineers I led as frontend tech lead at JPMorgan Chase (WePay)</p></div>
+    <div><b>Nearly 4 years</b><p>as frontend tech lead at JPMorgan Chase (WePay)</p></div>
     <div><b>5 years</b><p>co-owning and running a small business in Sunnyvale</p></div>
   </div>
 </section>
@@ -251,7 +255,7 @@ footer{padding-top:24px;margin-top:36px;border-top:1px solid currentColor;font-s
       <p class="zh" lang="zh-Hant">中文也可以，歡迎用中文跟我聯絡。</p>
     </div>
     <div>
-      <p>I have spent ten years building software and leading teams. At JPMorgan Chase (WePay) I was a frontend tech lead for almost four years, leading about 15 engineers. Today I am Head of Engineering at Spuree and a founding engineer at Continuity (CONT'D). Outside work I co-owned a cake business in Sunnyvale for five years and built its online ordering site, so I know both sides: building the product and running the business.</p>
+      <p>I have spent ten years building software and leading teams. At JPMorgan Chase (WePay) I was a frontend tech lead for almost four years. Today I am Head of Engineering at Spuree and a founding engineer at Continuity (CONT'D). Outside work I co-owned a cake business in Sunnyvale for five years and built its online ordering site, so I know both sides: building the product and running the business.</p>
       <div class="facts">
         <div><span>2025 – now</span><p>Head of Engineering, Spuree · Founding Engineer, Continuity (CONT'D)</p></div>
         <div><span>2018 – 2025</span><p>JPMorgan Chase (WePay), Software Engineer to Senior Lead Software Engineer; frontend tech lead for almost four years</p></div>
